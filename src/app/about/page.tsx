@@ -106,7 +106,6 @@ export default function AboutUsPage() {
             imageSrc="https://img.b2bpic.net/free-photo/narrow-street-greenwich-village-new-york_141793-10870.jpg"
             imageAlt="Charming street in Greenwich Village, New York"
             useInvertedBackground={false}
-            mediaPosition="right"
             mediaAnimation="slide-up"
             metricsAnimation="opacity"
           />
