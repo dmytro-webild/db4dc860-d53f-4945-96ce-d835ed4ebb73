@@ -26,40 +26,24 @@ export default function LandingPage() {
       <NavbarLayoutFloatingInline
       navItems={[
         {
-          name: "Home",
-          id: "/",
-        },
+          name: "Home",          id: "/"},
         {
-          name: "About Us",
-          id: "/about",
-        },
+          name: "About Us",          id: "/about"},
         {
-          name: "Menu",
-          id: "/menu",
-        },
+          name: "Menu",          id: "/menu"},
         {
-          name: "Gallery",
-          id: "/gallery",
-        },
+          name: "Gallery",          id: "/gallery"},
         {
-          name: "Reviews",
-          id: "/reviews",
-        },
+          name: "Reviews",          id: "/reviews"},
         {
-          name: "Reservation",
-          id: "/reservation",
-        },
+          name: "Reservation",          id: "/reservation"},
         {
-          name: "Contact",
-          id: "/contact",
-        },
+          name: "Contact",          id: "/contact"},
       ]}
       logoSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=au73wn"
       brandName="The Culinary Canvas"
       button={{
-        text: "Book Now",
-        href: "/reservation",
-      }}
+        text: "Book Now",        href: "/reservation"}}
       animateOnLoad={true}
     />
   </div>
@@ -69,9 +53,7 @@ export default function LandingPage() {
       useInvertedBackground={true}
       title="Experience Unforgettable Dining"
       description={[
-        "Making a reservation at The Culinary Canvas is the first step towards an extraordinary culinary journey. We look forward to welcoming you and providing an unparalleled dining experience.",
-        "Our team is dedicated to accommodating your preferences and ensuring your visit is perfect, whether it's an intimate dinner, a celebratory event, or a casual get-together.",
-      ]}
+        "Making a reservation at The Culinary Canvas is the first step towards an extraordinary culinary journey. We look forward to welcoming you and providing an unparalleled dining experience.",        "Our team is dedicated to accommodating your preferences and ensuring your visit is perfect, whether it's an intimate dinner, a celebratory event, or a casual get-together."]}
     />
   </div>
 
@@ -79,15 +61,13 @@ export default function LandingPage() {
       <ContactCTA
       useInvertedBackground={false}
       background={{
-        variant: "plain",
-      }}
+        variant: "plain"}}
       tag="Secure Your Table"
       title="Make Your Reservation"
       description="Please fill out the form below to request a table. Our team will confirm your booking shortly. For parties larger than 6, please call us directly."
       buttons={[
         {
-          text: "Submit Reservation",
-          onClick: "() => console.log('Reservation Submitted')",
+          text: "Submit Reservation",          onClick: () => console.log('Reservation Submitted'),
         },
       ]}
     />
@@ -99,13 +79,9 @@ export default function LandingPage() {
       logoAlt="The Culinary Canvas Logo"
       logoText="The Culinary Canvas"
       leftLink={{
-        text: "Privacy Policy",
-        href: "/privacy",
-      }}
+        text: "Privacy Policy",        href: "/privacy"}}
       rightLink={{
-        text: "Terms of Service",
-        href: "/terms",
-      }}
+        text: "Terms of Service",        href: "/terms"}}
     />
   </div>
       </ReactLenis>
