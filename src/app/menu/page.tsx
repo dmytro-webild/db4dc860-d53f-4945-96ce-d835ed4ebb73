@@ -104,7 +104,7 @@ export default function MenuPage() {
             useInvertedBackground={false}
             products={[
               {
-                id: "mocktail-1",                name: "Sunset Spritz",                price: "$12",                variant: "Mocktails",                imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EFieG8AnxoSAURNj1ExCHsQX5k/uploaded-1779783599807-s1pth65t.png",                imageAlt: "Refreshing sunset spritz mocktail"
+                id: "mocktail-1",                name: "Sunset Spritz",                price: "$12",                variant: "Mocktails",                imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EFieG8AnxoSAURNj1ExCHsQX5k/uploaded-1779783599807-s1pth65t.png?_wi=2",                imageAlt: "Refreshing sunset spritz mocktail"
               },
               {
                 id: "mocktail-2",                name: "Berry Bliss",                price: "$12",                variant: "Mocktails",                imageSrc: "http://img.b2bpic.net/free-photo/closeup-refreshing-drink-made-with-berries-mint-ice_23-2149520932.jpg",                imageAlt: "Vibrant berry bliss mocktail"

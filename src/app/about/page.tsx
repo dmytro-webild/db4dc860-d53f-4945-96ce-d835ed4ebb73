@@ -60,7 +60,7 @@ export default function AboutPage() {
           <MediaAbout
             title="The Legacy of Vittorio Antonini"
             description="Discover the inspiring journey of Vittorio Antonini, a visionary chef whose passion for authentic Italian cuisine laid the foundation for The Culinary Canvas. His dedication to culinary artistry and creating unforgettable dining experiences continues to guide our philosophy."
-            imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EFieG8AnxoSAURNj1ExCHsQX5k/uploaded-1779783599807-s1pth65t.png"
+            imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EFieG8AnxoSAURNj1ExCHsQX5k/uploaded-1779783599807-s1pth65t.png?_wi=1"
             imageAlt="Vittorio Antonini, the founder chef"
             useInvertedBackground={false}
             ariaLabel="Vittorio Antonini's story section"
