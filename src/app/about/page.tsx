@@ -2,12 +2,13 @@
 
 import { ThemeProvider } from "@/providers/themeProvider/ThemeProvider";
 import ReactLenis from "lenis/react";
-import FooterLogoReveal from '@/components/sections/footer/FooterLogoReveal';
 import NavbarLayoutFloatingInline from '@/components/navbar/NavbarLayoutFloatingInline';
-import TeamCardEleven from '@/components/sections/team/TeamCardEleven';
-import TextSplitAbout from '@/components/sections/about/TextSplitAbout';
+import MetricSplitMediaAbout from '@/components/sections/about/MetricSplitMediaAbout';
+import FeatureCardNineteen from '@/components/sections/feature/FeatureCardNineteen';
+import ContactCTA from '@/components/sections/contact/ContactCTA';
+import FooterLogoReveal from '@/components/sections/footer/FooterLogoReveal';
 
-export default function LandingPage() {
+export default function AboutUsPage() {
   return (
     <ThemeProvider
         defaultButtonVariant="elastic-effect"
@@ -22,93 +23,125 @@ export default function LandingPage() {
         headingFontWeight="medium"
     >
       <ReactLenis root>
-  <div id="nav" data-section="nav">
-      <NavbarLayoutFloatingInline
-      navItems={[
-        {
-          name: "Home",          id: "/"
-        },
-        {
-          name: "About Us",          id: "/about"
-        },
-        {
-          name: "Menu",          id: "/menu"
-        },
-        {
-          name: "Gallery",          id: "/gallery"
-        },
-        {
-          name: "Reviews",          id: "/reviews"
-        },
-        {
-          name: "Reservation",          id: "/reservation"
-        },
-        {
-          name: "Contact",          id: "/contact"
-        }
-      ]}
-      logoSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=au73wn"
-      brandName="The Culinary Canvas"
-      button={{
-        text: "Book Now",        href: "/reservation"
-      }}
-      animateOnLoad={true}
-    />
-  </div>
+        <div id="nav" data-section="nav">
+          <NavbarLayoutFloatingInline
+            navItems={[
+              {
+                name: "Home",                id: "/"
+              },
+              {
+                name: "About Us",                id: "/about"
+              },
+              {
+                name: "Menu",                id: "/menu"
+              },
+              {
+                name: "Gallery",                id: "/gallery"
+              },
+              {
+                name: "Reviews",                id: "/reviews"
+              },
+              {
+                name: "Reservation",                id: "/reservation"
+              },
+              {
+                name: "Contact",                id: "/contact"
+              }
+            ]}
+            logoSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=au73wn"
+            brandName="The Culinary Canvas"
+            button={{
+              text: "Book Now",              href: "/reservation"
+            }}
+            animateOnLoad={true}
+          />
+        </div>
 
-  <div id="about-us-story" data-section="about-us-story">
-      <TextSplitAbout
-      useInvertedBackground={true}
-      title="Our Story: Where Passion Meets Plate"
-      description={[
-        "The Culinary Canvas was born from a deep-rooted passion for fine dining and a desire to transform meals into an art form. Established in 2023, our founders envisioned a space where innovation in cuisine could flourish alongside a commitment to timeless hospitality.",        "We believe that dining should be an immersive experience, a journey that engages all the senses. From the meticulous sourcing of seasonal ingredients to the artistic presentation of each dish, our philosophy is centered on creating moments of pure culinary delight. We constantly strive to push the boundaries of flavor and technique, ensuring every visit is an unforgettable adventure for our guests."
-      ]}
-      buttons={[
-        {
-          text: "Our Mission",          href: "/about#mission"
-        }
-      ]}
-    />
-  </div>
+        <div id="about-vittorio" data-section="about-vittorio">
+          <MetricSplitMediaAbout
+            title="Vittorio's Vision: A Legacy of Flavor"
+            description="Born from a deep passion for authentic Italian cuisine, Vittorio's journey from a small Sicilian village to the heart of Greenwich Village is a tale of dedication. He brought with him not just recipes, but the very soul of his family's culinary heritage, striving to share genuine Italian flavors with New York."
+            metrics={[
+              { value: "25+", title: "Years Experience" },
+              { value: "5", title: "Generations of Recipes" },
+              { value: "10K+", title: "Happy Diners" }
+            ]}
+            imageSrc="https://img.b2bpic.net/free-photo/chef-preparing-delicious-food_23-2149021200.jpg"
+            imageAlt="Chef Vittorio at work in the kitchen"
+            useInvertedBackground={false}
+            mediaAnimation="slide-up"
+            metricsAnimation="opacity"
+          />
+        </div>
 
-  <div id="about-us-team" data-section="about-us-team">
-      <TeamCardEleven
-      animationType="slide-up"
-      textboxLayout="default"
-      useInvertedBackground={false}
-      groups={[
-        {
-          id: "culinary-team",          groupTitle: "Culinary Maestros",          members: [
-            {
-              id: "chef-emily",              title: "Emily Rodriguez",              subtitle: "Head Chef",              detail: "A visionary in modern cuisine, Chef Emily combines classical techniques with innovative flair, drawing inspiration from global flavors to create truly unique dishes.",              imageSrc: "http://img.b2bpic.net/free-photo/female-chef-white-uniform-standing-with-crossed-arms-looking-confident_176474-11696.jpg",              imageAlt: "Portrait of Head Chef Emily Rodriguez"
-            },
-            {
-              id: "sommelier-david",              title: "David Lee",              subtitle: "Head Sommelier",              detail: "With an encyclopedic knowledge of wines, David curates our award-winning wine list and guides guests to the perfect pairing for their meal.",              imageSrc: "http://img.b2bpic.net/free-photo/front-view-man-proposing_23-2148060587.jpg",              imageAlt: "Portrait of Head Sommelier David Lee"
-            },
-            {
-              id: "manager-sarah",              title: "Sarah Miller",              subtitle: "Restaurant Manager",              detail: "Sarah ensures every aspect of your dining experience is seamless and exceptional, overseeing our dedicated team with grace and precision.",              imageSrc: "http://img.b2bpic.net/free-photo/portrait-professional-server-posing-with-confidence-with-arms-crossed_482257-122122.jpg",              imageAlt: "Portrait of Restaurant Manager Sarah Miller"
-            }
-          ]
-        }
-      ]}
-      title="Meet Our Dedicated Team"
-      description="Behind every exquisite dish and seamless service is a team of passionate professionals committed to creating an unforgettable experience for you."
-    />
-  </div>
+        <div id="our-philosophy" data-section="our-philosophy">
+          <FeatureCardNineteen
+            title="Our Philosophy: The Art of Italian Dining"
+            description="At The Culinary Canvas, every element of your meal is a testament to our commitment to authenticity, tradition, and the freshest ingredients."
+            features={[
+              {
+                tag: "Tradition",                title: "Family Traditions",                subtitle: "Recipes Passed Down Through Generations",                description: "Our menu is a homage to the time-honored dishes and culinary secrets handed down through Vittorio's family, ensuring every bite tells a story of heritage and love.",                imageSrc: "https://img.b2bpic.net/free-photo/pizza-with-salami-cheese-peppers_140725-7809.jpg",                imageAlt: "Traditional Italian pizza"
+              },
+              {
+                tag: "Quality",                title: "Authentic Ingredients",                subtitle: "Sourced with Care from Italy and Local Farms",                description: "We believe the soul of great food lies in its ingredients. We meticulously select the finest olive oils, artisanal cheeses, and fresh produce, often importing directly from Italy or partnering with local purveyors.",                imageSrc: "https://img.b2bpic.net/free-photo/italian-food_140725-1163.jpg",                imageAlt: "Fresh Italian ingredients like tomatoes, basil, and pasta"
+              },
+              {
+                tag: "Experience",                title: "Garden Dining Concept",                subtitle: "Dine Al Fresco in Our Urban Oasis",                description: "Experience the charm of our outdoor garden dining area, a tranquil escape where fresh air enhances the flavors of our dishes, offering a unique al fresco experience in the heart of the city.",                imageSrc: "https://img.b2bpic.net/free-photo/restaurant-terrace_1112-2384.jpg",                imageAlt: "Outdoor garden dining area"
+              }
+            ]}
+            textboxLayout="default"
+            useInvertedBackground={true}
+          />
+        </div>
 
-  <div id="footer" data-section="footer">
-      <FooterLogoReveal
-      logoSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=au73wn"
-      logoAlt="The Culinary Canvas Logo"
-      logoText="The Culinary Canvas"
-      leftLink={{
-        text: "Privacy Policy",        href: "/privacy"
-      }}
-      rightLink={{
-        text: "Terms of Service",        href: "/terms"
-      }}
-    />
-  </div>
+        <div id="restaurant-history" data-section="restaurant-history">
+          <MetricSplitMediaAbout
+            title="Our Journey in Greenwich Village"
+            description="Since opening our doors, The Culinary Canvas has become a beloved fixture in Greenwich Village. We've watched families grow, celebrated countless milestones, and established ourselves as a destination for authentic Italian dining, consistently evolving while staying true to our roots."
+            metrics={[
+              { value: "2008", title: "Established" },
+              { value: "Greenwich Village", title: "Location" },
+              { value: "4.9", title: "Average Rating" }
+            ]}
+            imageSrc="https://img.b2bpic.net/free-photo/narrow-street-greenwich-village-new-york_141793-10870.jpg"
+            imageAlt="Charming street in Greenwich Village, New York"
+            useInvertedBackground={false}
+            mediaPosition="right"
+            mediaAnimation="slide-up"
+            metricsAnimation="opacity"
+          />
+        </div>
+
+        <div id="reservation-cta" data-section="reservation-cta">
+          <ContactCTA
+            useInvertedBackground={false}
+            background={{
+              variant: "radial-gradient"
+            }}
+            tag="Reserve Your Spot"
+            title="Book Your Table Today"
+            description="Secure your unforgettable dining experience at The Culinary Canvas. Join us for a culinary journey unlike any other."
+            buttons={[
+              {
+                text: "Make a Reservation",                href: "/reservation"
+              }
+            ]}
+          />
+        </div>
+
+        <div id="footer" data-section="footer">
+          <FooterLogoReveal
+            logoSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=au73wn"
+            logoAlt="The Culinary Canvas Logo"
+            logoText="The Culinary Canvas"
+            leftLink={{
+              text: "Privacy Policy",              href: "/privacy"
+            }}
+            rightLink={{
+              text: "Terms of Service",              href: "/terms"
+            }}
+          />
+        </div>
       </ReactLenis>
     </ThemeProvider>
   );
