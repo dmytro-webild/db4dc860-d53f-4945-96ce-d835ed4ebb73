@@ -46,6 +46,7 @@ export default function ReservationPage() {
             title="Make Your Reservation"
             description="Please provide your details, preferred date, time, guest count, and any special occasion requests (like anniversary or birthday) below. We look forward to welcoming you!"
             tag="Online Booking"
+            useInvertedBackground={false}
             inputPlaceholder="Your Name, Email, Phone, Date (MM/DD/YYYY), Time (HH:MM AM/PM), Guest Count, Special Occasion (e.g., Anniversary, Birthday)"
             buttonText="Confirm Reservation"
             centered={true}

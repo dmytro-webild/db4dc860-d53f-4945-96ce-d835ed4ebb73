@@ -65,8 +65,8 @@ export default function MenuPage() {
             description="Complement your meal with a perfect drink from our curated collection, from invigorating coffees to fine wines."
             products={[]}
             className="py-24 md:py-32"
-            titleClassName="text-center"
-            descriptionClassName="text-center max-w-2xl mx-auto"
+            textBoxTitleClassName="text-center"
+            textBoxDescriptionClassName="text-center max-w-2xl mx-auto"
           />
         </div>
 

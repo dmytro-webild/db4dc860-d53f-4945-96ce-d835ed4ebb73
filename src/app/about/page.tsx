@@ -74,7 +74,6 @@ export default function AboutPage() {
             imageSrc="http://img.b2bpic.net/free-photo/side-view-pizza-dough-tomato-sauce-cheese_23-2148784379.jpg"
             imageAlt="Traditional Italian cooking"
             useInvertedBackground={true}
-            mediaPosition="right"
             ariaLabel="Italian traditions section"
           />
         </div>
@@ -97,7 +96,6 @@ export default function AboutPage() {
             imageSrc="http://img.b2bpic.net/free-photo/garden-party-with-pizza-outdoor-restaurant_1262-12000.jpg"
             imageAlt="Outdoor garden dining area"
             useInvertedBackground={true}
-            mediaPosition="right"
             ariaLabel="Garden dining concept section"
           />
         </div>
@@ -120,7 +118,6 @@ export default function AboutPage() {
             imageSrc="http://img.b2bpic.net/free-photo/close-up-chef-working-with-dough_23-2148784405.jpg"
             imageAlt="Chef making handmade pasta"
             useInvertedBackground={true}
-            mediaPosition="right"
             ariaLabel="Handmade cooking commitment section"
           />
         </div>
