@@ -57,6 +57,7 @@ export default function ReservationPage() {
               console.log('Reservation request submitted:', input);
               alert('Thank you for your reservation request! We will contact you shortly to confirm.');
             }}
+            useInvertedBackground={false}
           />
         </div>
 
