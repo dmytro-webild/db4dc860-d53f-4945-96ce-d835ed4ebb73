@@ -1,24 +1,24 @@
-'use client';
+"use client";
 
 import { ThemeProvider } from "@/providers/themeProvider/ThemeProvider";
 import ReactLenis from "lenis/react";
-import ContactForm from '@/components/form/ContactForm';
-import NavbarLayoutFloatingInline from '@/components/navbar/NavbarLayoutFloatingInline';
-import FooterLogoReveal from '@/components/sections/footer/FooterLogoReveal';
+import ContactSplit from "@/components/sections/contact/ContactSplit";
+import NavbarLayoutFloatingInline from "@/components/navbar/NavbarLayoutFloatingInline";
+import FooterLogoReveal from "@/components/sections/footer/FooterLogoReveal";
 
 export default function ReservationPage() {
   return (
     <ThemeProvider
-        defaultButtonVariant="elastic-effect"
-        defaultTextAnimation="entrance-slide"
-        borderRadius="soft"
-        contentWidth="compact"
-        sizing="largeSizeMediumTitles"
-        background="noise"
-        cardStyle="layered-gradient"
-        primaryButtonStyle="primary-glow"
-        secondaryButtonStyle="radial-glow"
-        headingFontWeight="medium"
+      defaultButtonVariant="elastic-effect"
+      defaultTextAnimation="entrance-slide"
+      borderRadius="soft"
+      contentWidth="compact"
+      sizing="largeSizeMediumTitles"
+      background="noise"
+      cardStyle="layered-gradient"
+      primaryButtonStyle="primary-glow"
+      secondaryButtonStyle="radial-glow"
+      headingFontWeight="medium"
     >
       <ReactLenis root>
         <div id="nav" data-section="nav">
@@ -42,14 +42,21 @@ export default function ReservationPage() {
         </div>
 
         <div id="reservation-form" data-section="reservation-form">
-          <ContactForm
-            title="Make Your Reservation"
-            description="Please provide your details, preferred date, time, guest count, and any special occasion requests (like anniversary or birthday) below. We look forward to welcoming you!"
-            tag="Online Booking"
-            useInvertedBackground={false}
-            inputPlaceholder="Your Name, Email, Phone, Date (MM/DD/YYYY), Time (HH:MM AM/PM), Guest Count, Special Occasion (e.g., Anniversary, Birthday)"
-            buttonText="Confirm Reservation"
-            centered={true}
+          <ContactSplit
+            tag="Book Your Experience"
+            title="Make a Reservation"
+            description="To secure your table at The Culinary Canvas, please provide your details and reservation preferences below. Our team will contact you shortly to confirm your booking."
+            imageSrc="http://img.b2bpic.net/free-photo/arrangement-elegant-plates-forks-knives-napkins_140725-8290.jpg"
+            imageAlt="Elegant table setting in a restaurant"
+            mediaPosition="right"
+            background={{ variant: "radial-gradient" }}
+            inputPlaceholder="Your Name, Email, Desired Date (e.g., MM/DD/YYYY), Time (e.g., HH:MM PM), Number of Guests, Special Occasion (e.g., Anniversary, Birthday)"
+            buttonText="Submit Reservation Request"
+            termsText="By submitting this form, you agree to our reservation policy. We will contact you within 24 hours to confirm your booking."
+            onSubmit={(input) => {
+              console.log('Reservation request submitted:', input);
+              alert('Thank you for your reservation request! We will contact you shortly to confirm.');
+            }}
           />
         </div>
 
