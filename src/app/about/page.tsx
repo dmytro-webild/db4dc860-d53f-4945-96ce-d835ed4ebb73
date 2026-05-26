@@ -2,12 +2,13 @@
 
 import { ThemeProvider } from "@/providers/themeProvider/ThemeProvider";
 import ReactLenis from "lenis/react";
+import NavbarLayoutFloatingInline from '@/components/navbar/NavbarLayoutFloatingInline';
+import MetricSplitMediaAbout from '@/components/sections/about/MetricSplitMediaAbout';
+import FeatureCardNineteen from '@/components/sections/feature/FeatureCardNineteen';
 import ContactCTA from '@/components/sections/contact/ContactCTA';
 import FooterLogoReveal from '@/components/sections/footer/FooterLogoReveal';
-import NavbarLayoutFloatingInline from '@/components/navbar/NavbarLayoutFloatingInline';
-import MediaAbout from '@/components/sections/about/MediaAbout';
 
-export default function AboutPage() {
+export default function AboutUsPage() {
   return (
     <ThemeProvider
         defaultButtonVariant="elastic-effect"
@@ -56,69 +57,58 @@ export default function AboutPage() {
           />
         </div>
 
-        <div id="vittorio-antonini-story" data-section="vittorio-antonini-story">
-          <MediaAbout
-            title="The Legacy of Vittorio Antonini"
-            description="Discover the inspiring journey of Vittorio Antonini, a visionary chef whose passion for authentic Italian cuisine laid the foundation for The Culinary Canvas. His dedication to culinary artistry and creating unforgettable dining experiences continues to guide our philosophy."
-            imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EFieG8AnxoSAURNj1ExCHsQX5k/uploaded-1779783599807-s1pth65t.png?_wi=1"
-            imageAlt="Vittorio Antonini, the founder chef"
+        <div id="about-vittorio" data-section="about-vittorio">
+          <MetricSplitMediaAbout
+            title="Vittorio's Vision: A Legacy of Flavor"
+            description="Born from a deep passion for authentic Italian cuisine, Vittorio's journey from a small Sicilian village to the heart of Greenwich Village is a tale of dedication. He brought with him not just recipes, but the very soul of his family's culinary heritage, striving to share genuine Italian flavors with New York."
+            metrics={[
+              { value: "25+", title: "Years Experience" },
+              { value: "5", title: "Generations of Recipes" },
+              { value: "10K+", title: "Happy Diners" }
+            ]}
+            imageSrc="https://img.b2bpic.net/free-photo/chef-preparing-delicious-food_23-2149021200.jpg"
+            imageAlt="Chef Vittorio at work in the kitchen"
             useInvertedBackground={false}
-            ariaLabel="Vittorio Antonini's story section"
+            mediaAnimation="slide-up"
+            metricsAnimation="opacity"
           />
         </div>
 
-        <div id="italian-traditions" data-section="italian-traditions">
-          <MediaAbout
-            title="Rooted in Italian Family Traditions"
-            description="Our kitchen is a tribute to generations of Italian family cooking. From cherished recipes passed down through Vittorio's family to the warmth of shared meals, we bring the heart and soul of Italian tradition to every dish we create."
-            imageSrc="http://img.b2bpic.net/free-photo/side-view-pizza-dough-tomato-sauce-cheese_23-2148784379.jpg"
-            imageAlt="Traditional Italian cooking"
+        <div id="our-philosophy" data-section="our-philosophy">
+          <FeatureCardNineteen
+            title="Our Philosophy: The Art of Italian Dining"
+            description="At The Culinary Canvas, every element of your meal is a testament to our commitment to authenticity, tradition, and the freshest ingredients."
+            features={[
+              {
+                tag: "Tradition",                title: "Family Traditions",                subtitle: "Recipes Passed Down Through Generations",                description: "Our menu is a homage to the time-honored dishes and culinary secrets handed down through Vittorio's family, ensuring every bite tells a story of heritage and love.",                imageSrc: "https://img.b2bpic.net/free-photo/pizza-with-salami-cheese-peppers_140725-7809.jpg",                imageAlt: "Traditional Italian pizza"
+              },
+              {
+                tag: "Quality",                title: "Authentic Ingredients",                subtitle: "Sourced with Care from Italy and Local Farms",                description: "We believe the soul of great food lies in its ingredients. We meticulously select the finest olive oils, artisanal cheeses, and fresh produce, often importing directly from Italy or partnering with local purveyors.",                imageSrc: "https://img.b2bpic.net/free-photo/italian-food_140725-1163.jpg",                imageAlt: "Fresh Italian ingredients like tomatoes, basil, and pasta"
+              },
+              {
+                tag: "Experience",                title: "Garden Dining Concept",                subtitle: "Dine Al Fresco in Our Urban Oasis",                description: "Experience the charm of our outdoor garden dining area, a tranquil escape where fresh air enhances the flavors of our dishes, offering a unique al fresco experience in the heart of the city.",                imageSrc: "https://img.b2bpic.net/free-photo/restaurant-terrace_1112-2384.jpg",                imageAlt: "Outdoor garden dining area"
+              }
+            ]}
+            textboxLayout="default"
             useInvertedBackground={true}
-            ariaLabel="Italian traditions section"
           />
         </div>
 
-        <div id="authentic-ingredients" data-section="authentic-ingredients">
-          <MediaAbout
-            title="Our Philosophy: Authenticity in Every Ingredient"
-            description="We believe exceptional food begins with exceptional ingredients. Our commitment to sourcing the finest, most authentic produce, meats, and cheeses ensures a true taste of Italy in every bite, honoring the purity of natural flavors."
-            imageSrc="http://img.b2bpic.net/free-photo/fresh-colorful-various-vegetables-wooden-background_140725-7287.jpg"
-            imageAlt="Fresh, authentic ingredients"
+        <div id="restaurant-history" data-section="restaurant-history">
+          <MetricSplitMediaAbout
+            title="Our Journey in Greenwich Village"
+            description="Since opening our doors, The Culinary Canvas has become a beloved fixture in Greenwich Village. We've watched families grow, celebrated countless milestones, and established ourselves as a destination for authentic Italian dining, consistently evolving while staying true to our roots."
+            metrics={[
+              { value: "2008", title: "Established" },
+              { value: "Greenwich Village", title: "Location" },
+              { value: "4.9", title: "Average Rating" }
+            ]}
+            imageSrc="https://img.b2bpic.net/free-photo/narrow-street-greenwich-village-new-york_141793-10870.jpg"
+            imageAlt="Charming street in Greenwich Village, New York"
             useInvertedBackground={false}
-            ariaLabel="Authentic ingredients philosophy section"
-          />
-        </div>
-
-        <div id="garden-dining" data-section="garden-dining">
-          <MediaAbout
-            title="An Enchanting Garden Dining Concept"
-            description="Experience dining amidst nature in our beautiful garden space. Designed as a serene escape from the city, our garden offers a unique ambiance where exquisite cuisine meets the tranquility of lush greenery, perfect for any occasion."
-            imageSrc="http://img.b2bpic.net/free-photo/garden-party-with-pizza-outdoor-restaurant_1262-12000.jpg"
-            imageAlt="Outdoor garden dining area"
-            useInvertedBackground={true}
-            ariaLabel="Garden dining concept section"
-          />
-        </div>
-
-        <div id="greenwich-village-history" data-section="greenwich-village-history">
-          <MediaAbout
-            title="A Culinary Landmark in Greenwich Village"
-            description="Nestled in the historic heart of Greenwich Village, The Culinary Canvas is more than a restaurant; it's a part of the neighborhood's rich tapestry. We draw inspiration from the vibrant history and artistic spirit of our surroundings, creating a dining experience that is uniquely New York."
-            imageSrc="http://img.b2bpic.net/free-photo/new-york-skyline-buildings-architecture_1203-5182.jpg"
-            imageAlt="Greenwich Village street scene"
-            useInvertedBackground={false}
-            ariaLabel="Greenwich Village history section"
-          />
-        </div>
-
-        <div id="handmade-cooking" data-section="handmade-cooking">
-          <MediaAbout
-            title="The Art of Handmade Italian Cooking"
-            description="Our commitment to handmade Italian cooking is at the core of who we are. From fresh pasta made daily to slow-simmered sauces and meticulously prepared entrees, every dish reflects our dedication to traditional techniques and the artistry of the culinary craft."
-            imageSrc="http://img.b2bpic.net/free-photo/close-up-chef-working-with-dough_23-2148784405.jpg"
-            imageAlt="Chef making handmade pasta"
-            useInvertedBackground={true}
-            ariaLabel="Handmade cooking commitment section"
+            mediaPosition="right"
+            mediaAnimation="slide-up"
+            metricsAnimation="opacity"
           />
         </div>
 
