@@ -28,25 +28,25 @@ export default function LandingPage() {
       <NavbarLayoutFloatingInline
       navItems={[
         {
-          name: "Home",          id: "/"
+          name: "Home",          href: "/"
         },
         {
-          name: "About Us",          id: "/about"
+          name: "About Us",          href: "/about"
         },
         {
-          name: "Menu",          id: "/menu"
+          name: "Menu",          href: "/menu"
         },
         {
-          name: "Gallery",          id: "/gallery"
+          name: "Gallery",          href: "/gallery"
         },
         {
-          name: "Reviews",          id: "/reviews"
+          name: "Reviews",          href: "/reviews"
         },
         {
-          name: "Reservation",          id: "/reservation"
+          name: "Reservation",          href: "/reservation"
         },
         {
-          name: "Contact",          id: "/contact"
+          name: "Contact",          href: "/contact"
         }
       ]}
       logoSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=au73wn"
